@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "equibles": {
+      "serverUrl": "https://mcp.equibles.com/mcp?auth=oauth"
+    }
+  }
+}
