@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "equibles",
+  "displayName": "Equibles",
+  "version": "1.0.0",
+  "description": "Research stocks using SEC filings, financial statements, 13F holdings, insider trades, earnings call transcripts, stock prices and macroeconomic data.",
+  "logo": "assets/equibles-logo-plate-512.png",
+  "suggestedPrompts": [
+    "Using Equibles, who are NVIDIA's top institutional holders this quarter?",
+    "Using Equibles, summarize Microsoft's most recent earnings call.",
+    "Using Equibles, search Apple's latest 10-K for supply risks and cite the lines."
+  ],
+  "author": { "name": "Equibles", "url": "https://equibles.com" },
+  "homepage": "https://equibles.com",
+  "repository": "https://github.com/daniel3303/stock-market-mcp-server",
+  "license": "MIT",
+  "keywords": ["equibles", "finance", "financial-research", "stocks", "sec-filings", "mcp"]
+}
