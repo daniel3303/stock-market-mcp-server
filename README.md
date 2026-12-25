@@ -2,6 +2,8 @@
 
 130 MCP tools for AI agents like Claude, ChatGPT and Cursor: SEC filings, fundamentals, 13F institutional holdings, insider and congressional trades, earnings call transcripts, options chains, live quotes, IPO filings, short interest, macro data, and your own portfolio. Free hosted tier, or self-host the open-source stack.
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-daniel3303-stock-market-mcp-server-4f9fe553/badge.svg)](https://www.tensorblock.co/mcp/servers/github-daniel3303-stock-market-mcp-server-4f9fe553)
+
 [![Discovery repo: MIT](https://img.shields.io/badge/discovery%20repo-MIT-blue.svg)](LICENSE)
 [![Tools](https://img.shields.io/badge/tools-130-brightgreen.svg)](#tools)
 [![Free tier](https://img.shields.io/badge/free%20tier-100%20req%2Fday-orange.svg)](#pricing--rate-limits)
