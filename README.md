@@ -130,6 +130,23 @@ Or add a `.vscode/mcp.json` with a `"servers"` object using the same URL and `Au
 { "servers": { "equibles": { "type": "http", "url": "https://mcp.equibles.com/mcp", "headers": { "Authorization": "Bearer eq_your_api_key" } } } }
 ```
 
+### Agent Foundation (a13n)
+
+Connect to the hosted Equibles endpoint over OAuth dynamic client registration via the [Equibles listing on Agent Foundation](https://a13n.dev/integrations/#equibles), or add this Harness UI configuration:
+
+```yaml
+schema_version: "2"
+kind: mcp_server
+id: mcp-equibles
+name: Equibles
+transport:
+  url: https://mcp.equibles.com/mcp?auth=oauth
+  oauth:
+    registration: dcr
+```
+
+Complete OAuth sign-in in your browser when prompted.
+
 ### Any MCP client
 
 Use the HTTP transport with URL `https://mcp.equibles.com/mcp`, authenticating with an `Authorization: Bearer eq_...` header or a `?api_key=eq_...` query parameter.
